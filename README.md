@@ -4,7 +4,7 @@ Final Project Data Science, AMJS 2027 IT Division BINUS.
 Steven Widinata · NIM 2902577462 · Area kerja: Data Science (DS)
 
 **Buka notebook di Colab:**
-https://colab.research.google.com/github/stevenwidinata-sys/DSC_STEVEN_WIDINATA_2902577462/blob/main/DS_STEVEN_WIDINATA_2902577462.ipynb
+https://colab.research.google.com/github/StevenWidinata/DSC_STEVEN_WIDINATA_2902577462/blob/main/DS_STEVEN_WIDINATA_2902577462.ipynb
 
 ## Ringkasan
 Model klasifikasi yang memperkirakan, pada saat pemesanan dibuat, peluang sebuah pemesanan hotel akan dibatalkan. Tim *revenue management* bisa memakai peluang ini untuk mengatur overbooking per tanggal dan memprioritaskan tindakan pada pemesanan berisiko tinggi.
