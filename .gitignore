@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / credentials (never commit)
+.env*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# Build output / submission package
+dist/
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
