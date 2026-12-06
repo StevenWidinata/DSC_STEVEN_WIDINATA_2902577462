@@ -48,7 +48,7 @@ Notebook juga menguji ketahanan model: dilatih dengan data 2015–2016 dan diuji
 Salinan file disimpan di `data/` supaya notebook bisa dijalankan tanpa login atau API key Kaggle.
 
 ## Menjalankan
-- **Colab:** buka link di atas, lalu *Runtime → Run all* (sekitar 11 menit di laptop 12 core; lebih lama di Colab gratis yang hanya punya 2 CPU, sebagian besar untuk tuning).
+- **Colab:** buka link di atas, lalu *Runtime → Run all* (sekitar 40 menit di Colab gratis dengan 2 CPU, sebagian besar untuk tuning; sudah diuji tanpa error pada 6 Desember 2026).
 - **Lokal:**
   ```bash
   python -m venv .venv
@@ -56,3 +56,4 @@ Salinan file disimpan di `data/` supaya notebook bisa dijalankan tanpa login ata
   pip install -r requirements.txt
   jupyter nbconvert --to notebook --execute --inplace DS_STEVEN_WIDINATA_2902577462.ipynb
   ```
+  Di laptop 12 core waktu jalannya sekitar 11 menit.
