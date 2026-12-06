@@ -48,7 +48,7 @@ Notebook juga menguji ketahanan model: dilatih dengan data 2015–2016 dan diuji
 Salinan file disimpan di `data/` supaya notebook bisa dijalankan tanpa login atau API key Kaggle.
 
 ## Menjalankan
-- **Colab:** buka link di atas, lalu *Runtime → Run all* (sekitar 25–30 menit dengan 2 CPU Colab, sebagian besar untuk tuning).
+- **Colab:** buka link di atas, lalu *Runtime → Run all* (sekitar 11 menit di laptop 12 core; lebih lama di Colab gratis yang hanya punya 2 CPU, sebagian besar untuk tuning).
 - **Lokal:**
   ```bash
   python -m venv .venv
